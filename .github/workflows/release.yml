@@ -29,6 +29,8 @@ jobs:
 
   release-ubuntu:
     needs: create-release
+    permissions:
+      contents: write
     strategy:
       matrix:
         os: [24.04]
