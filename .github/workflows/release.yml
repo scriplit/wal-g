@@ -77,6 +77,9 @@ jobs:
       - name: Throw-away brotli
         run: git -C submodules/brotli reset --hard
 
+      - name: Re-tag locally for clean go mod meta
+        run: git tag -f ${{ github.ref_name }}
+
       - name: Build WAL-G
         run: make ${{ matrix.db }}_build
 
