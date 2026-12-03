@@ -409,8 +409,10 @@ docker_lint:
 deps: go_deps link_external_deps
 
 go_deps:
+ifdef USE_BROTLI
 	if [ ! -f submodules/brotli/CMakeLists.txt ]; then git submodule update --init; fi
 	cp CMakeLists-brotli.txt submodules/brotli/CMakeLists.txt
+endif
 	go mod vendor
 ifdef USE_LZO
 	sed -i 's|\(#cgo LDFLAGS:\) .*|\1 -Wl,-Bstatic -llzo2 -Wl,-Bdynamic|' vendor/github.com/cyberdelia/lzo/lzo.go
