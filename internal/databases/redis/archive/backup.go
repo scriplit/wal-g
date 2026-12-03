@@ -7,12 +7,12 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/wal-g/wal-g/internal"
-	client "github.com/wal-g/wal-g/internal/databases/redis/client"
-	"github.com/wal-g/wal-g/internal/fileparts"
-	"github.com/wal-g/wal-g/internal/printlist"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	client "github.com/wal-g/wal-g/v3/internal/databases/redis/client"
+	"github.com/wal-g/wal-g/v3/internal/fileparts"
+	"github.com/wal-g/wal-g/v3/internal/printlist"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 const (

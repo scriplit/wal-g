@@ -4,7 +4,7 @@ import (
 	"io"
 
 	"github.com/pierrec/lz4/v4"
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 )
 
 const (

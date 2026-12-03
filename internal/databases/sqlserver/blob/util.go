@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/wal-g/tracelog"
-	conf "github.com/wal-g/wal-g/internal/config"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
 )
 
 var ErrNoLease = errors.New("no lease")

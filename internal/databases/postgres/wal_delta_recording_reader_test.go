@@ -8,10 +8,10 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
-	"github.com/wal-g/wal-g/internal/walparser"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 var ParserFilePath = path.Join(WalgTestDataFolderPath, postgres.RecordPartFilename)

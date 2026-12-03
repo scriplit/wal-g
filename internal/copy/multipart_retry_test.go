@@ -19,10 +19,10 @@ import (
 	smithyhttp "github.com/aws/smithy-go/transport/http"
 	dto "github.com/prometheus/client_model/go"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/statistics"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
-	walgS3 "github.com/wal-g/wal-g/pkg/storages/s3"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/statistics"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
+	walgS3 "github.com/wal-g/wal-g/v3/pkg/storages/s3"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func TestMultipartCopyRetries(t *testing.T) {

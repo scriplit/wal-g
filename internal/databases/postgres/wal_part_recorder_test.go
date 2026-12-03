@@ -4,8 +4,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
-	"github.com/wal-g/wal-g/testtools"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/testtools"
 )
 
 func TestSavePreviousWalTail(t *testing.T) {

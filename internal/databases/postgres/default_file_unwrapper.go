@@ -6,7 +6,7 @@ import (
 	"os"
 
 	"github.com/pkg/errors"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // DefaultFileUnwrapper is used for default (backup-push) backups

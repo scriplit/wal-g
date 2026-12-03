@@ -10,12 +10,12 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	copyutil "github.com/wal-g/wal-g/internal/copy"
-	"github.com/wal-g/wal-g/internal/databases/greenplum"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	copyutil "github.com/wal-g/wal-g/v3/internal/copy"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 type listingGuard struct {

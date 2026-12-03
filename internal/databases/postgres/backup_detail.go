@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/printlist"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/printlist"
 )
 
 // BackupDetail is used to append ExtendedMetadataDto details to BackupTime struct

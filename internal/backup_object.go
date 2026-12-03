@@ -3,9 +3,9 @@ package internal
 import (
 	"time"
 
-	"github.com/wal-g/wal-g/internal/multistorage/consts"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/consts"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func NewDefaultBackupObject(object storage.Object) BackupObject {

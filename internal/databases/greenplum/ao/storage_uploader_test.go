@@ -15,13 +15,13 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/zeebo/xxh3"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/crypto/openpgp"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/ao"
-	"github.com/wal-g/wal-g/internal/walparser"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/crypto/openpgp"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/ao"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 type TestFileInfo struct {

@@ -6,9 +6,9 @@ import (
 	"time"
 
 	"github.com/wal-g/tracelog"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/databases/mongo/archive"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/archive"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 )
 
 func LoadBackups(ctx context.Context, downloader archive.Downloader) ([]*models.Backup, error) {

@@ -8,13 +8,13 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
-	"github.com/wal-g/wal-g/internal/multistorage"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/test/mocks"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/internal/multistorage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/test/mocks"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 	"go.uber.org/mock/gomock"
 )
 

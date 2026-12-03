@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
 )
 
 func NewSegBackupHandler(ctx context.Context, arguments postgres.BackupArguments) (*postgres.BackupHandler, error) {

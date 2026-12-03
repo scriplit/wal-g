@@ -8,8 +8,8 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/webserver"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/webserver"
 )
 
 func RequireServesPprof(t *testing.T, start func()) {

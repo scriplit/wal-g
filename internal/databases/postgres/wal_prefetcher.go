@@ -8,8 +8,8 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
 )
 
 type WalPrefetcher interface {

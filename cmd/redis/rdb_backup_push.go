@@ -6,12 +6,12 @@ import (
 	"os"
 
 	"github.com/spf13/cobra"
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	redisdb "github.com/wal-g/wal-g/internal/databases/redis"
-	"github.com/wal-g/wal-g/internal/databases/redis/archive"
-	client "github.com/wal-g/wal-g/internal/databases/redis/client"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	redisdb "github.com/wal-g/wal-g/v3/internal/databases/redis"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/archive"
+	client "github.com/wal-g/wal-g/v3/internal/databases/redis/client"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 var (

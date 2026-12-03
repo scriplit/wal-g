@@ -10,11 +10,11 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/databases/greenplum"
-	"github.com/wal-g/wal-g/internal/printlist"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum"
+	"github.com/wal-g/wal-g/v3/internal/printlist"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func TestBackupListFlagsFindsBackups(t *testing.T) {

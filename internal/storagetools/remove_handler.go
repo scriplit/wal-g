@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func HandleRemove(ctx context.Context, prefix string, folder storage.Folder) error {

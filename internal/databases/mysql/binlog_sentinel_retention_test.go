@@ -9,9 +9,9 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	copyutil "github.com/wal-g/wal-g/internal/copy"
-	"github.com/wal-g/wal-g/internal/databases/mysql"
-	"github.com/wal-g/wal-g/pkg/storages/s3"
+	copyutil "github.com/wal-g/wal-g/v3/internal/copy"
+	"github.com/wal-g/wal-g/v3/internal/databases/mysql"
+	"github.com/wal-g/wal-g/v3/pkg/storages/s3"
 )
 
 func TestBinlogSentinelSkipsRetention(t *testing.T) {

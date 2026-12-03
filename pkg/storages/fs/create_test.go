@@ -8,7 +8,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func TestCreateObjectExclusive(t *testing.T) {

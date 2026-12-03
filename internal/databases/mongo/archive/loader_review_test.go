@@ -5,8 +5,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func TestLegacyBackupMetadataReadAndDeletionAreSeparate(t *testing.T) {

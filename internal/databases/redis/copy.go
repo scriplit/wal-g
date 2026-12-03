@@ -4,9 +4,9 @@ import (
 	"context"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/copy"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/copy"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func BuildCopyPlan(ctx context.Context, from, to storage.Folder, backupName string) (*copy.Plan, error) {

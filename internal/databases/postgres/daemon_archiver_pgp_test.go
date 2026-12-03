@@ -8,11 +8,11 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/multistorage"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/multistorage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func TestDaemonArchiverReadsRotatedPGPKey(t *testing.T) {

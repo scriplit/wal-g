@@ -4,11 +4,11 @@ import (
 	"context"
 	"path/filepath"
 
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/databases/redis/aof"
-	"github.com/wal-g/wal-g/internal/databases/redis/archive"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/aof"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/archive"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func HandleAofFetchPush(

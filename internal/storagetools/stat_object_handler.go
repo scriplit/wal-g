@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // HandleStatObject prints metadata of a single object in the same format as the folder listing does. Unlike listing,

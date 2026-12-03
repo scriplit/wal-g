@@ -3,8 +3,8 @@ package postgres
 import (
 	"io"
 
-	"github.com/wal-g/wal-g/internal/walparser/parsingutil"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/walparser/parsingutil"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 type WalPartDataType uint8

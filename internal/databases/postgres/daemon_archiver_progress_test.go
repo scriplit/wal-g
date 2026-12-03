@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/asm"
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/asm"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 )
 
 // Match the reported backlog: the foreground and one speculative upload stay

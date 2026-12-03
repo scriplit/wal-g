@@ -20,7 +20,7 @@ import (
 	"github.com/moby/moby/api/types/network"
 	"github.com/moby/moby/client"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/tests_func/utils"
+	"github.com/wal-g/wal-g/v3/tests_func/utils"
 )
 
 var Docker *client.Client

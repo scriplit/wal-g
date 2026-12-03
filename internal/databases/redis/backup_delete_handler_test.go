@@ -5,9 +5,9 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	redisdb "github.com/wal-g/wal-g/internal/databases/redis"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	redisdb "github.com/wal-g/wal-g/v3/internal/databases/redis"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func TestDeleteRejectsBrokenOrRedirectedSentinel(t *testing.T) {

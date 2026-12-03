@@ -3,8 +3,8 @@ package mongo
 import (
 	"github.com/spf13/cobra"
 	"github.com/wal-g/tracelog"
-	conf "github.com/wal-g/wal-g/internal/config"
-	mongodb "github.com/wal-g/wal-g/internal/databases/mongo"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	mongodb "github.com/wal-g/wal-g/v3/internal/databases/mongo"
 )
 
 var (

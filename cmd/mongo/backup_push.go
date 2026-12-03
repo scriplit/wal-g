@@ -5,12 +5,12 @@ import (
 
 	"github.com/spf13/cobra"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/databases/mongo"
-	"github.com/wal-g/wal-g/internal/databases/mongo/archive"
-	"github.com/wal-g/wal-g/internal/databases/mongo/client"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/archive"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/client"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 const (

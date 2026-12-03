@@ -10,8 +10,8 @@ import (
 	"github.com/aws/smithy-go"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	walgs3 "github.com/wal-g/wal-g/pkg/storages/s3"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	walgs3 "github.com/wal-g/wal-g/v3/pkg/storages/s3"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // readCheckS3Client records listing calls. Its ListObjectsV2 always reports a

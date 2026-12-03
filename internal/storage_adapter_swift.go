@@ -2,7 +2,7 @@
 
 package internal
 
-import "github.com/wal-g/wal-g/pkg/storages/swift"
+import "github.com/wal-g/wal-g/v3/pkg/storages/swift"
 
 func init() {
 	registerStorageAdapter(StorageAdapter{storageType: "SWIFT", settingNames: swift.SettingList, configure: swift.ConfigureStorage})

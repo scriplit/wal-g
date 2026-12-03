@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 	"github.com/zeebo/xxh3"
 )
 

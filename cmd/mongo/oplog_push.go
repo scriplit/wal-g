@@ -6,16 +6,16 @@ import (
 
 	"github.com/spf13/cobra"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/databases/mongo"
-	"github.com/wal-g/wal-g/internal/databases/mongo/archive"
-	"github.com/wal-g/wal-g/internal/databases/mongo/client"
-	"github.com/wal-g/wal-g/internal/databases/mongo/discovery"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
-	"github.com/wal-g/wal-g/internal/databases/mongo/stages"
-	"github.com/wal-g/wal-g/internal/databases/mongo/stats"
-	"github.com/wal-g/wal-g/internal/webserver"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/archive"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/client"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/discovery"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/stages"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/stats"
+	"github.com/wal-g/wal-g/v3/internal/webserver"
 )
 
 // oplogPushCmd represents the continuous oplog archiving procedure

@@ -7,8 +7,8 @@ import (
 
 	db "github.com/mongodb/mongo-tools/common/db"
 	mock "github.com/stretchr/testify/mock"
-	client "github.com/wal-g/wal-g/internal/databases/mongo/client"
-	models "github.com/wal-g/wal-g/internal/databases/mongo/models"
+	client "github.com/wal-g/wal-g/v3/internal/databases/mongo/client"
+	models "github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 	bson "go.mongodb.org/mongo-driver/v2/bson"
 )
 

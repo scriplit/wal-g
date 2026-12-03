@@ -6,8 +6,8 @@ import (
 	"io"
 	"sync"
 
-	"github.com/wal-g/wal-g/tests_func/mongodb/mongoload/internal"
-	"github.com/wal-g/wal-g/tests_func/mongodb/mongoload/models"
+	"github.com/wal-g/wal-g/v3/tests_func/mongodb/mongoload/internal"
+	"github.com/wal-g/wal-g/v3/tests_func/mongodb/mongoload/models"
 	"go.mongodb.org/mongo-driver/v2/mongo"
 )
 

@@ -4,7 +4,7 @@ import (
 	"io"
 	"testing"
 
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 )
 
 type interruptedReader struct {

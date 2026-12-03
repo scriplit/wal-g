@@ -2,7 +2,7 @@
 
 package internal
 
-import "github.com/wal-g/wal-g/pkg/storages/azure"
+import "github.com/wal-g/wal-g/v3/pkg/storages/azure"
 
 func init() {
 	registerStorageAdapter(StorageAdapter{storageType: "AZ", settingNames: azure.SettingList, configure: azure.ConfigureStorage})

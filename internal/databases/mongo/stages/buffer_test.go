@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 func buildFileBuffer(path string) *FileBuffer {

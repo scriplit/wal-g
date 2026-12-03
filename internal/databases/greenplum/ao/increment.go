@@ -9,10 +9,10 @@ import (
 
 	"github.com/pkg/errors"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/ioextensions"
-	"github.com/wal-g/wal-g/internal/limiters"
-	"github.com/wal-g/wal-g/internal/walparser/parsingutil"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/limiters"
+	"github.com/wal-g/wal-g/v3/internal/walparser/parsingutil"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 const SignatureMagicNumber byte = 0x56

@@ -8,7 +8,7 @@ import (
 
 	"github.com/pkg/errors"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 // temporary flag is used in tar interpreter to determine if it should use new unwrap logic

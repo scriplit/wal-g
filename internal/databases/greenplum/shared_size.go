@@ -5,11 +5,11 @@ import (
 	"fmt"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/ao"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/pax"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/ao"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/pax"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // SharedSizeDTO is the cluster-level counterpart of the per-segment files metadata. A cluster

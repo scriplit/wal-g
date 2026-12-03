@@ -5,7 +5,7 @@ import (
 	"regexp"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 type FilesToExtractProvider interface {

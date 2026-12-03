@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/asm"
+	"github.com/wal-g/wal-g/v3/internal/asm"
 )
 
 type pair struct {

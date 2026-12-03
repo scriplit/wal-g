@@ -3,7 +3,7 @@ package gp
 import (
 	"testing"
 
-	"github.com/wal-g/wal-g/internal/testutils"
+	"github.com/wal-g/wal-g/v3/internal/testutils"
 )
 
 func TestCopyStartsWebServer(t *testing.T) {

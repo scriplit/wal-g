@@ -8,10 +8,10 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/compression/none"
-	"github.com/wal-g/wal-g/pkg/storages/fs"
-	"github.com/wal-g/wal-g/test/mocks"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/compression/none"
+	"github.com/wal-g/wal-g/v3/pkg/storages/fs"
+	"github.com/wal-g/wal-g/v3/test/mocks"
 	"go.uber.org/mock/gomock"
 )
 

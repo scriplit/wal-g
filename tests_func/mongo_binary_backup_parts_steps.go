@@ -14,9 +14,9 @@ import (
 	"github.com/cucumber/godog"
 	"github.com/pierrec/lz4/v4"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/crypto/openpgp"
-	"github.com/wal-g/wal-g/tests_func/helpers"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/crypto/openpgp"
+	"github.com/wal-g/wal-g/v3/tests_func/helpers"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func setupMongodbBinaryBackupPartsSteps(ctx *godog.ScenarioContext, tctx *TestContext) {

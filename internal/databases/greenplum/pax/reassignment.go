@@ -3,8 +3,8 @@ package pax
 import (
 	"context"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // FetchReferencedFiles returns the PAX storage paths and sizes referenced by backupTime.

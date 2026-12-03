@@ -6,9 +6,9 @@ import (
 	"strings"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/walparser"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 const (

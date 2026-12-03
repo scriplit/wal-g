@@ -1,6 +1,6 @@
 package postgres
 
-import "github.com/wal-g/wal-g/utility"
+import "github.com/wal-g/wal-g/v3/utility"
 
 type ScannedSegmentStatus int
 

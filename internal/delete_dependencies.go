@@ -12,7 +12,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func (m *DeletionMetadata) collectDependencyField(field string) {

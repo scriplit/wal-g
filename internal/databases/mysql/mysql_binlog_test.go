@@ -10,7 +10,7 @@ import (
 	"github.com/go-mysql-org/go-mysql/mysql"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
 )
 
 const testFilenameSmall = "testdata/binlog_small_test"

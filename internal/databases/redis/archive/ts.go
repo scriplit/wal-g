@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // EnrichWithAttachedTS adds metadata from an attached TS sentinel to a main backup.

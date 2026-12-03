@@ -5,10 +5,10 @@ import (
 	"time"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/databases/etcd"
-	"github.com/wal-g/wal-g/testtools"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/databases/etcd"
+	"github.com/wal-g/wal-g/v3/testtools"
 )
 
 func init() {

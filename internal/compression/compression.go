@@ -3,10 +3,10 @@ package compression
 import (
 	"io"
 
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 )
 
-//go:generate mockgen -destination=../../test/mocks/mock_compressor.go -package mocks -build_flags -mod=readonly github.com/wal-g/wal-g/internal/compression Compressor
+//go:generate mockgen -destination=../../test/mocks/mock_compressor.go -package mocks -build_flags -mod=readonly github.com/wal-g/wal-g/v3/internal/compression Compressor
 type Compressor interface {
 	NewWriter(writer io.Writer) ioextensions.WriteFlushCloser
 	FileExtension() string

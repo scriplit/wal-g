@@ -7,9 +7,9 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
-	archivemocks "github.com/wal-g/wal-g/internal/databases/mongo/archive/mocks"
-	"github.com/wal-g/wal-g/internal/databases/mongo/client/mocks"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
+	archivemocks "github.com/wal-g/wal-g/v3/internal/databases/mongo/archive/mocks"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/client/mocks"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 	"go.mongodb.org/mongo-driver/v2/bson"
 )
 

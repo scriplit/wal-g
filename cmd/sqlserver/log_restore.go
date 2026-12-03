@@ -4,8 +4,8 @@ import (
 	"time"
 
 	"github.com/spf13/cobra"
-	"github.com/wal-g/wal-g/internal/databases/sqlserver"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/databases/sqlserver"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 const logRestoreShortDescription = "Restores log from the storage"

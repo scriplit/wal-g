@@ -10,8 +10,8 @@ import (
 
 	"github.com/ProtonMail/go-crypto/openpgp"
 	"github.com/pkg/errors"
-	"github.com/wal-g/wal-g/internal/crypto"
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 )
 
 // Crypter incapsulates specific of cypher method

@@ -6,8 +6,8 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
-	conf "github.com/wal-g/wal-g/internal/config"
-	copyutil "github.com/wal-g/wal-g/internal/copy"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	copyutil "github.com/wal-g/wal-g/v3/internal/copy"
 )
 
 func TestOptionsFromConfigs(t *testing.T) {

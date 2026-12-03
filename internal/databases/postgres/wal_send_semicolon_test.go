@@ -7,7 +7,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgproto3"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
 )
 
 // TestWalSendHandlesSemicolonCommands checks that replication commands

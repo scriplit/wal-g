@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // Archive path constants.

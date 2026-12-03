@@ -9,7 +9,7 @@ import (
 	"unsafe"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // This code is an adaptation of Postgres data page checksum calculation code written in Go.

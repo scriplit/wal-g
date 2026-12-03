@@ -6,10 +6,10 @@ import (
 
 	"github.com/spf13/cobra"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/multistorage/exec"
-	"github.com/wal-g/wal-g/internal/storagetools"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/exec"
+	"github.com/wal-g/wal-g/v3/internal/storagetools"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 const (

@@ -13,11 +13,11 @@ import (
 
 	"github.com/cyberdelia/lzo"
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal"
-	walg_lzo "github.com/wal-g/wal-g/internal/compression/lzo"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	walg_lzo "github.com/wal-g/wal-g/v3/internal/compression/lzo"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // Test extraction of various lzo compressed tar files.

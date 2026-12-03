@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/multistorage/policies"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/policies"
 )
 
 // TODO: Unit tests: check Folder.statsCollector.ReportOperationResult calls

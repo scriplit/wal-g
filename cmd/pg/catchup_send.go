@@ -2,7 +2,7 @@ package pg
 
 import (
 	"github.com/spf13/cobra"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
 )
 
 const (

@@ -8,7 +8,7 @@ import (
 	"sync"
 
 	"github.com/ProtonMail/go-crypto/openpgp"
-	"github.com/wal-g/wal-g/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
 )
 
 // UploadKeyCache keeps the parsed public keys of the last file used to encrypt

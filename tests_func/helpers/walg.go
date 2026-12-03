@@ -12,7 +12,7 @@ import (
 	"go.mongodb.org/mongo-driver/v2/bson"
 
 	"github.com/wal-g/tracelog"
-	conf "github.com/wal-g/wal-g/internal/config"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
 )
 
 type Sentinel struct {

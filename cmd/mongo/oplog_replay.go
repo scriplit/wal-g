@@ -3,9 +3,9 @@ package mongo
 import (
 	"github.com/spf13/cobra"
 	"github.com/wal-g/tracelog"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/databases/mongo"
-	"github.com/wal-g/wal-g/internal/databases/mongo/binary"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/binary"
 )
 
 const (

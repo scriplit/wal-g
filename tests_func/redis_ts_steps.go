@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/cucumber/godog"
-	"github.com/wal-g/wal-g/tests_func/helpers"
+	"github.com/wal-g/wal-g/v3/tests_func/helpers"
 )
 
 const tsTestBackupID = "functional-test-ts-backup"

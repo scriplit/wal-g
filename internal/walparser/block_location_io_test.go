@@ -7,7 +7,7 @@ import (
 
 	"github.com/pkg/errors"
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/walparser"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
 )
 
 var locations = []walparser.BlockLocation{

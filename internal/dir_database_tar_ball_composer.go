@@ -6,7 +6,7 @@ import (
 	"os"
 	"path"
 
-	"github.com/wal-g/wal-g/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
 	"golang.org/x/sync/errgroup"
 )
 

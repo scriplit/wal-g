@@ -1,8 +1,8 @@
 package multistorage
 
 import (
-	"github.com/wal-g/wal-g/internal/multistorage/consts"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/consts"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // StorageTeller is any object that can tell the name of the storage in which it is stored.

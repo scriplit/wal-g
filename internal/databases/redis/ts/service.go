@@ -5,12 +5,12 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/databases/redis/archive"
-	"github.com/wal-g/wal-g/internal/databases/redis/pin"
-	"github.com/wal-g/wal-g/internal/fileparts"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/archive"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/pin"
+	"github.com/wal-g/wal-g/v3/internal/fileparts"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 type PushArgs struct {

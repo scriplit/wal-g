@@ -9,12 +9,12 @@ import (
 
 	"github.com/RoaringBitmap/roaring/v2"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/databases/postgres/errors"
-	"github.com/wal-g/wal-g/internal/ioextensions"
-	"github.com/wal-g/wal-g/internal/limiters"
-	"github.com/wal-g/wal-g/internal/walparser"
-	"github.com/wal-g/wal-g/internal/walparser/parsingutil"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres/errors"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/limiters"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
+	"github.com/wal-g/wal-g/v3/internal/walparser/parsingutil"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 const (

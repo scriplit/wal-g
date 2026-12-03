@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 )
 
 func TestEnrichWithTarPathsIncludesAllFileParts(t *testing.T) {

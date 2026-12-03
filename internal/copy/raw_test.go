@@ -10,15 +10,15 @@ import (
 
 	dto "github.com/prometheus/client_model/go"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/compression"
-	copyutil "github.com/wal-g/wal-g/internal/copy"
-	etcdcopy "github.com/wal-g/wal-g/internal/databases/etcd"
-	rediscopy "github.com/wal-g/wal-g/internal/databases/redis"
-	"github.com/wal-g/wal-g/internal/statistics"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/testtools"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/compression"
+	copyutil "github.com/wal-g/wal-g/v3/internal/copy"
+	etcdcopy "github.com/wal-g/wal-g/v3/internal/databases/etcd"
+	rediscopy "github.com/wal-g/wal-g/v3/internal/databases/redis"
+	"github.com/wal-g/wal-g/v3/internal/statistics"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/testtools"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func TestAddSourceObjectsMatchesSingleCalls(t *testing.T) {

@@ -21,12 +21,12 @@ import (
 	osscred "github.com/aliyun/alibabacloud-oss-go-sdk-v2/oss/credentials"
 	cloudswift "github.com/ncw/swift/v2"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/pkg/storages/azure"
-	"github.com/wal-g/wal-g/pkg/storages/gcs"
-	"github.com/wal-g/wal-g/pkg/storages/oss"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/pkg/storages/swift"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/pkg/storages/azure"
+	"github.com/wal-g/wal-g/v3/pkg/storages/gcs"
+	"github.com/wal-g/wal-g/v3/pkg/storages/oss"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/swift"
 	"google.golang.org/api/option"
 )
 

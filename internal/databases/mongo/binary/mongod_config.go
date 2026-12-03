@@ -6,7 +6,7 @@ import (
 	"strings"
 
 	"github.com/pkg/errors"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/utility"
 	"gopkg.in/yaml.v3"
 )
 

@@ -4,7 +4,7 @@ import (
 	"context"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 // MarkBackup marks a backup as permanent or impermanent

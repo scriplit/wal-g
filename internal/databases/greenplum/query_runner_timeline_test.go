@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
 )
 
 func TestBuildReadTimelineBySegmentUsesVersionedWalFunctions(t *testing.T) {

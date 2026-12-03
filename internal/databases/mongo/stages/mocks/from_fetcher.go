@@ -6,7 +6,7 @@ import (
 	context "context"
 
 	mock "github.com/stretchr/testify/mock"
-	models "github.com/wal-g/wal-g/internal/databases/mongo/models"
+	models "github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 
 	sync "sync"
 )

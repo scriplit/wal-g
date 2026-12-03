@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/spf13/cobra"
-	"github.com/wal-g/wal-g/internal/testutils"
+	"github.com/wal-g/wal-g/v3/internal/testutils"
 )
 
 func TestCopyCommandsStartWebServer(t *testing.T) {

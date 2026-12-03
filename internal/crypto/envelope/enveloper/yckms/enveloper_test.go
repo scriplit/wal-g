@@ -8,7 +8,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/crypto/envelope"
+	"github.com/wal-g/wal-g/v3/internal/crypto/envelope"
 )
 
 func TestSerializeDeserializeKeyHeader(t *testing.T) {

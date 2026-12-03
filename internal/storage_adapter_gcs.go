@@ -2,7 +2,7 @@
 
 package internal
 
-import "github.com/wal-g/wal-g/pkg/storages/gcs"
+import "github.com/wal-g/wal-g/v3/pkg/storages/gcs"
 
 func init() {
 	registerStorageAdapter(StorageAdapter{storageType: "GS", settingNames: gcs.SettingList, configure: gcs.ConfigureStorage})

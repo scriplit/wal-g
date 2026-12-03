@@ -12,13 +12,13 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/test/mocks"
-	"github.com/wal-g/wal-g/testtools"
-	mock_internal "github.com/wal-g/wal-g/testtools/mocks"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/test/mocks"
+	"github.com/wal-g/wal-g/v3/testtools"
+	mock_internal "github.com/wal-g/wal-g/v3/testtools/mocks"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func init() {

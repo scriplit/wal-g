@@ -11,8 +11,8 @@ import (
 	"sync/atomic"
 
 	"github.com/pierrec/lz4/v4"
-	"github.com/wal-g/wal-g/internal/crypto"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // FileTarBall represents a tarball that is

@@ -2,7 +2,7 @@
 
 package internal
 
-import "github.com/wal-g/wal-g/pkg/storages/s3"
+import "github.com/wal-g/wal-g/v3/pkg/storages/s3"
 
 func init() {
 	registerStorageAdapter(StorageAdapter{

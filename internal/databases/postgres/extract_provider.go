@@ -3,7 +3,7 @@ package postgres
 import (
 	"context"
 
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 type ExtractProvider interface {

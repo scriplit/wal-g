@@ -11,14 +11,14 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	conf "github.com/wal-g/wal-g/internal/config"
-	"github.com/wal-g/wal-g/internal/crypto"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/ao"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/pax"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
-	"github.com/wal-g/wal-g/internal/multistorage"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/ao"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/pax"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/internal/multistorage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 	"golang.org/x/sync/errgroup"
 )
 

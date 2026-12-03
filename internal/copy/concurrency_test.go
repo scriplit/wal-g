@@ -13,10 +13,10 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
-	conf "github.com/wal-g/wal-g/internal/config"
-	copyutil "github.com/wal-g/wal-g/internal/copy"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/testtools"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
+	copyutil "github.com/wal-g/wal-g/v3/internal/copy"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/testtools"
 )
 
 type gatedPutFolder struct {

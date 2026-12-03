@@ -7,7 +7,7 @@ import (
 
 	"github.com/pkg/errors"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/databases/mongo/stages"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/stages"
 )
 
 const mongodExitDetectionTimeout = time.Second

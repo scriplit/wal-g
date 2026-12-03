@@ -4,9 +4,9 @@
 package compression
 
 import (
-	"github.com/wal-g/wal-g/internal/compression/lz4"
-	"github.com/wal-g/wal-g/internal/compression/lzma"
-	"github.com/wal-g/wal-g/internal/compression/none"
+	"github.com/wal-g/wal-g/v3/internal/compression/lz4"
+	"github.com/wal-g/wal-g/v3/internal/compression/lzma"
+	"github.com/wal-g/wal-g/v3/internal/compression/none"
 )
 
 var CompressingAlgorithms = []string{lz4.AlgorithmName, lzma.AlgorithmName, none.AlgorithmName}

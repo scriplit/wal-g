@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/ao"
-	"github.com/wal-g/wal-g/internal/databases/greenplum/pax"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/ao"
+	"github.com/wal-g/wal-g/v3/internal/databases/greenplum/pax"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 type referencedFilesFetcher func(

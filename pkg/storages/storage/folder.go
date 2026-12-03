@@ -9,8 +9,8 @@ import (
 )
 
 //go:generate mockery --name Folder
-//go:generate mockgen -destination=../../../test/mocks/mock_folder.go -package mocks -build_flags -mod=readonly github.com/wal-g/wal-g/pkg/storages/storage Folder
-//go:generate mockgen -destination=../../../test/mocks/mock_folder_ext.go -package mocks -build_flags -mod=readonly github.com/wal-g/wal-g/pkg/storages/storage FolderExt
+//go:generate mockgen -destination=../../../test/mocks/mock_folder.go -package mocks -build_flags -mod=readonly github.com/wal-g/wal-g/v3/pkg/storages/storage Folder
+//go:generate mockgen -destination=../../../test/mocks/mock_folder_ext.go -package mocks -build_flags -mod=readonly github.com/wal-g/wal-g/v3/pkg/storages/storage FolderExt
 
 // SizedReader reports the number of bytes that remain to be read. It allows
 // storage implementations to tune uploads without buffering the content.

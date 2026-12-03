@@ -5,9 +5,9 @@ import (
 	"time"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/databases/mongo/archive"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/archive"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 )
 
 type PurgeSettings struct {

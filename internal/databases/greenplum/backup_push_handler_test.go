@@ -11,7 +11,7 @@ import (
 	"github.com/apache/cloudberry-go-libs/cluster"
 	"github.com/google/uuid"
 
-	"github.com/wal-g/wal-g/internal/config"
+	"github.com/wal-g/wal-g/v3/internal/config"
 )
 
 func TestBuildBackupPushCommand(t *testing.T) {

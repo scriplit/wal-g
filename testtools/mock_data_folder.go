@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"io"
 
-	"github.com/wal-g/wal-g/internal/fsutil"
+	"github.com/wal-g/wal-g/v3/internal/fsutil"
 )
 
 type MockDataFolder map[string]*bytes.Buffer

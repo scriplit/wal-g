@@ -3,7 +3,7 @@ package postgres
 import (
 	"sync"
 
-	"github.com/wal-g/wal-g/internal/walparser"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
 )
 
 type DeltaFileChanWriter struct {

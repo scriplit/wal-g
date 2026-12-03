@@ -7,7 +7,7 @@ import (
 	"github.com/apache/cloudberry-go-libs/cluster"
 	"github.com/spf13/viper"
 	"github.com/wal-g/tracelog"
-	conf "github.com/wal-g/wal-g/internal/config"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
 )
 
 type ActionHandler struct {

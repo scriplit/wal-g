@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	conf "github.com/wal-g/wal-g/internal/config"
+	conf "github.com/wal-g/wal-g/v3/internal/config"
 )
 
 // walReadyScanner retains its arithmetic cursor between polls. New contiguous

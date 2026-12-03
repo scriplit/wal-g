@@ -5,7 +5,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 // FileReaderMaker decompresses lzop tarballs from

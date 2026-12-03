@@ -14,7 +14,7 @@ import (
 
 	"github.com/spf13/viper"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 func TestS3PrimaryDiscoveryUnchangedWithFailover(t *testing.T) {

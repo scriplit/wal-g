@@ -10,7 +10,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/s3/types"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	walgs3 "github.com/wal-g/wal-g/pkg/storages/s3"
+	walgs3 "github.com/wal-g/wal-g/v3/pkg/storages/s3"
 )
 
 // mockS3ClientVersioning is a minimal walgs3.API used to drive ListObjectVersions

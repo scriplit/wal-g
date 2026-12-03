@@ -5,9 +5,9 @@ import (
 	"context"
 	"io"
 
-	"github.com/wal-g/wal-g/internal/ioextensions"
-	"github.com/wal-g/wal-g/internal/limiters"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/limiters"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 	"golang.org/x/time/rate"
 )
 

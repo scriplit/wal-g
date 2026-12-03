@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // TODO: Merge the settings and their default values with ones defined in internal/config.go

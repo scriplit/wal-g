@@ -7,9 +7,9 @@ import (
 
 	"github.com/RoaringBitmap/roaring/v2"
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/databases/postgres/errors"
-	"github.com/wal-g/wal-g/internal/ioextensions"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres/errors"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 // IncrementFileHeader contains "wi" at the head which stands for "wal-g increment"

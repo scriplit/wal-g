@@ -2,14 +2,14 @@ package universal
 
 import (
 	"github.com/spf13/cobra"
-	"github.com/wal-g/wal-g/cmd/common"
-	"github.com/wal-g/wal-g/cmd/etcd"
-	"github.com/wal-g/wal-g/cmd/fdb"
-	"github.com/wal-g/wal-g/cmd/mongo"
-	"github.com/wal-g/wal-g/cmd/mysql"
-	"github.com/wal-g/wal-g/cmd/pg"
-	"github.com/wal-g/wal-g/cmd/redis"
-	"github.com/wal-g/wal-g/cmd/sqlserver"
+	"github.com/wal-g/wal-g/v3/cmd/common"
+	"github.com/wal-g/wal-g/v3/cmd/etcd"
+	"github.com/wal-g/wal-g/v3/cmd/fdb"
+	"github.com/wal-g/wal-g/v3/cmd/mongo"
+	"github.com/wal-g/wal-g/v3/cmd/mysql"
+	"github.com/wal-g/wal-g/v3/cmd/pg"
+	"github.com/wal-g/wal-g/v3/cmd/redis"
+	"github.com/wal-g/wal-g/v3/cmd/sqlserver"
 )
 
 var (

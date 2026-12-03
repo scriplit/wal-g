@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"io"
 
-	"github.com/wal-g/wal-g/internal/databases/mongo/common"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/common"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // HandleBackupShow prints sentinel contents.

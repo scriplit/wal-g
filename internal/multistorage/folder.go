@@ -10,10 +10,10 @@ import (
 	"strings"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/multistorage/consts"
-	"github.com/wal-g/wal-g/internal/multistorage/policies"
-	"github.com/wal-g/wal-g/internal/multistorage/stats"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/consts"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/policies"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/stats"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 // UseAllAliveStorages makes a copy of the Folder that uses all currently alive storages.

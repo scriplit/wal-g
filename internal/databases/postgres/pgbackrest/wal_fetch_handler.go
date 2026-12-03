@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func HandleWalFetch(ctx context.Context, folder storage.Folder, stanza string, walFileName string, location string) error {

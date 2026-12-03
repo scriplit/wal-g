@@ -6,8 +6,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/fileparts"
-	"github.com/wal-g/wal-g/internal/printlist"
+	"github.com/wal-g/wal-g/v3/internal/fileparts"
+	"github.com/wal-g/wal-g/v3/internal/printlist"
 )
 
 func TestRedisMetaConstructorPreservesFinalizedSentinel(t *testing.T) {

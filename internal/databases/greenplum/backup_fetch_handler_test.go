@@ -8,8 +8,8 @@ import (
 	"github.com/apache/cloudberry-go-libs/cluster"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/config"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/config"
 )
 
 func TestPrepareContentIDsToFetch(t *testing.T) {

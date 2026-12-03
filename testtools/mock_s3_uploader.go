@@ -8,8 +8,8 @@ import (
 
 	"github.com/aws/aws-sdk-go-v2/feature/s3/manager"
 	"github.com/aws/aws-sdk-go-v2/service/s3"
-	"github.com/wal-g/wal-g/pkg/storages/memory"
-	walgs3 "github.com/wal-g/wal-g/pkg/storages/s3"
+	"github.com/wal-g/wal-g/v3/pkg/storages/memory"
+	walgs3 "github.com/wal-g/wal-g/v3/pkg/storages/s3"
 )
 
 // MockS3Uploader implements walgs3.UploaderAPI.

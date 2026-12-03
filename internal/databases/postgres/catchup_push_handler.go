@@ -4,9 +4,9 @@ import (
 	"context"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/databases/postgres/orioledb"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres/orioledb"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func extendExcludedFiles() {

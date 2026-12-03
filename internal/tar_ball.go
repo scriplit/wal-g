@@ -6,7 +6,7 @@ import (
 	"io"
 
 	"github.com/pkg/errors"
-	"github.com/wal-g/wal-g/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
 )
 
 // A TarBall represents one tar file.

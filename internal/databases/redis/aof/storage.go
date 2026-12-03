@@ -4,8 +4,8 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/wal-g/wal-g/internal/databases/redis/archive"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/archive"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func SentinelWithExistenceCheck(ctx context.Context, folder storage.Folder, backupName string) (archive.Backup, error) {

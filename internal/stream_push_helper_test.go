@@ -13,12 +13,12 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/wal-g/tracelog"
-	. "github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/compression"
-	functests "github.com/wal-g/wal-g/internal/testutils"
-	"github.com/wal-g/wal-g/pkg/storages/fs"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
-	"github.com/wal-g/wal-g/testtools"
+	. "github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/compression"
+	functests "github.com/wal-g/wal-g/v3/internal/testutils"
+	"github.com/wal-g/wal-g/v3/pkg/storages/fs"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/testtools"
 )
 
 const (

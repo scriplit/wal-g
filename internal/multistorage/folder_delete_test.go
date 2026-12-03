@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/multistorage/policies"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/multistorage/policies"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func TestRecoveryPinRequiresDestinationAndPreservesPrefix(t *testing.T) {

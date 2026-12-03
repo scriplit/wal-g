@@ -14,10 +14,10 @@ import (
 	io "io"
 	reflect "reflect"
 
-	internal "github.com/wal-g/wal-g/internal"
-	compression "github.com/wal-g/wal-g/internal/compression"
-	ioextensions "github.com/wal-g/wal-g/internal/ioextensions"
-	storage "github.com/wal-g/wal-g/pkg/storages/storage"
+	internal "github.com/wal-g/wal-g/v3/internal"
+	compression "github.com/wal-g/wal-g/v3/internal/compression"
+	ioextensions "github.com/wal-g/wal-g/v3/internal/ioextensions"
+	storage "github.com/wal-g/wal-g/v3/pkg/storages/storage"
 	gomock "go.uber.org/mock/gomock"
 )
 

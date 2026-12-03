@@ -2,7 +2,7 @@ package redis
 
 import (
 	"github.com/spf13/cobra"
-	redisdb "github.com/wal-g/wal-g/internal/databases/redis"
+	redisdb "github.com/wal-g/wal-g/v3/internal/databases/redis"
 )
 
 var (

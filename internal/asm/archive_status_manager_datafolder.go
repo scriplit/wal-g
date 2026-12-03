@@ -1,6 +1,6 @@
 package asm
 
-import "github.com/wal-g/wal-g/internal/fsutil"
+import "github.com/wal-g/wal-g/v3/internal/fsutil"
 
 type DataFolderASM struct {
 	folder fsutil.DataFolder

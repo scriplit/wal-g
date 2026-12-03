@@ -9,8 +9,8 @@ import (
 	"github.com/mongodb/mongo-tools/common/db"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
-	clientmocks "github.com/wal-g/wal-g/internal/databases/mongo/client/mocks"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
+	clientmocks "github.com/wal-g/wal-g/v3/internal/databases/mongo/client/mocks"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
 	"go.mongodb.org/mongo-driver/v2/bson"
 )
 

@@ -3,7 +3,7 @@ package multistorage
 import (
 	"context"
 
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func (mf Folder) SupportsCreateObject() bool {

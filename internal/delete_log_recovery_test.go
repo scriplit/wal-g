@@ -5,10 +5,10 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/internal/databases/mongo"
-	"github.com/wal-g/wal-g/internal/databases/mongo/models"
-	"github.com/wal-g/wal-g/pkg/storages/fs"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo"
+	"github.com/wal-g/wal-g/v3/internal/databases/mongo/models"
+	"github.com/wal-g/wal-g/v3/pkg/storages/fs"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func TestRecoveryMongoKeepsBoundaryAndPermanentInterval(t *testing.T) {

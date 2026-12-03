@@ -8,7 +8,7 @@ import (
 	reflect "reflect"
 	time "time"
 
-	storage "github.com/wal-g/wal-g/pkg/storages/storage"
+	storage "github.com/wal-g/wal-g/v3/pkg/storages/storage"
 	gomock "go.uber.org/mock/gomock"
 )
 

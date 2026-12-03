@@ -3,9 +3,9 @@ package redis
 import (
 	"context"
 
-	"github.com/wal-g/wal-g/internal"
-	redisdb "github.com/wal-g/wal-g/internal/databases/redis"
-	"github.com/wal-g/wal-g/utility"
+	"github.com/wal-g/wal-g/v3/internal"
+	redisdb "github.com/wal-g/wal-g/v3/internal/databases/redis"
+	"github.com/wal-g/wal-g/v3/utility"
 )
 
 func runAOFBackupFetch(ctx context.Context, backupName string) error {

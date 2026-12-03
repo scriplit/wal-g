@@ -5,7 +5,7 @@ import (
 	"path"
 	"strings"
 
-	"github.com/wal-g/wal-g/internal"
+	"github.com/wal-g/wal-g/v3/internal"
 )
 
 const (

@@ -3,7 +3,7 @@ package none
 import (
 	"io"
 
-	"github.com/wal-g/wal-g/internal/ioextensions"
+	"github.com/wal-g/wal-g/v3/internal/ioextensions"
 )
 
 const (

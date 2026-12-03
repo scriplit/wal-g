@@ -5,8 +5,8 @@ import (
 	"context"
 	"os"
 
-	"github.com/wal-g/wal-g/internal"
-	"github.com/wal-g/wal-g/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
 	"golang.org/x/sync/errgroup"
 )
 

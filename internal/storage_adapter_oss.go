@@ -2,7 +2,7 @@
 
 package internal
 
-import "github.com/wal-g/wal-g/pkg/storages/oss"
+import "github.com/wal-g/wal-g/v3/pkg/storages/oss"
 
 func init() {
 	registerStorageAdapter(StorageAdapter{storageType: "OSS", settingNames: oss.SettingList, configure: oss.ConfigureStorage})

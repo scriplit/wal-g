@@ -310,9 +310,7 @@ sudo apt install golang-go
 sudo apt install libbrotli-dev liblzo2-dev libsodium-dev curl cmake
 
 # Fetch project and build
-# Go 1.15 and below
-go get github.com/wal-g/wal-g
-# Go 1.16+ - just clone repository to $GOPATH
+# Use the Go version specified in go.mod, then clone the repository.
 # if you want to save space add --depth=1 or --single-branch
 git clone https://github.com/wal-g/wal-g $(go env GOPATH)/src/github.com/wal-g/wal-g
 
@@ -346,9 +344,7 @@ GOBIN=/usr/local/bin make pg_install
 brew install cmake
 
 # Fetch project and build
-# Go 1.15 and below
-go get github.com/wal-g/wal-g
-# Go 1.16+ - just clone repository to $GOPATH
+# Use the Go version specified in go.mod, then clone the repository.
 # if you want to save space add --depth=1 or --single-branch
 git clone https://github.com/wal-g/wal-g $(go env GOPATH)/src/github.com/wal-g/wal-g
 

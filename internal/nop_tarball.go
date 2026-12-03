@@ -6,7 +6,7 @@ import (
 	"io"
 	"sync/atomic"
 
-	"github.com/wal-g/wal-g/internal/crypto"
+	"github.com/wal-g/wal-g/v3/internal/crypto"
 )
 
 // NOPTarBall mocks a tarball. Used for prefault logic.

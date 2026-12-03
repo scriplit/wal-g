@@ -1,7 +1,7 @@
 package pax
 
 import (
-	"github.com/wal-g/wal-g/internal/walparser"
+	"github.com/wal-g/wal-g/v3/internal/walparser"
 )
 
 type FileKind string

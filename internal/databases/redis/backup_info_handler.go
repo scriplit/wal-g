@@ -7,9 +7,9 @@ import (
 	"reflect"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/databases/redis/archive"
-	"github.com/wal-g/wal-g/internal/printlist"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/databases/redis/archive"
+	"github.com/wal-g/wal-g/v3/internal/printlist"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func HandleBackupInfo(ctx context.Context, folder storage.Folder, backupName string, output io.Writer, tag string) {

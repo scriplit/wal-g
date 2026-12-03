@@ -8,8 +8,8 @@ import (
 	"strings"
 
 	"github.com/wal-g/tracelog"
-	"github.com/wal-g/wal-g/internal/databases/postgres"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/internal/databases/postgres"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 )
 
 func HandleWalShow(ctx context.Context, rootFolder storage.Folder, stanza string, outputWriter postgres.WalShowOutputWriter) error {

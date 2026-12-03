@@ -2,7 +2,7 @@
 
 package internal
 
-import "github.com/wal-g/wal-g/pkg/storages/sh"
+import "github.com/wal-g/wal-g/v3/pkg/storages/sh"
 
 func init() {
 	registerStorageAdapter(StorageAdapter{storageType: "SSH", settingNames: sh.SettingList, configure: sh.ConfigureStorage})

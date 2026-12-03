@@ -11,7 +11,7 @@ import (
 	gcs "cloud.google.com/go/storage"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/wal-g/wal-g/pkg/storages/storage"
+	"github.com/wal-g/wal-g/v3/pkg/storages/storage"
 	"google.golang.org/api/googleapi"
 	"google.golang.org/api/option"
 )

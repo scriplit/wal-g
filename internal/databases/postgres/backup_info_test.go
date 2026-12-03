@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	"github.com/wal-g/wal-g/internal/printlist"
+	"github.com/wal-g/wal-g/v3/internal/printlist"
 )
 
 func TestBackupInfo_PrintableFields(t *testing.T) {
