@@ -7,7 +7,6 @@ on:
 
 env:
   GOPROXY: "https://proxy.golang.org|direct"
-  USE_BROTLI: 1
   USE_LIBSODIUM: 1
   USE_LZO: 1
   DEBIAN_FRONTEND: noninteractive
@@ -16,6 +15,8 @@ jobs:
   # Prevents race conditions by creating the release only once before uploads.
   create-release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Create GitHub release
         uses: softprops/action-gh-release@v3
@@ -28,11 +29,13 @@ jobs:
 
   release-ubuntu:
     needs: create-release
+    permissions:
+      contents: write
     strategy:
       matrix:
-        os: [20.04, 22.04, 24.04]
-        db: [pg, mysql, sqlserver, redis, mongo, fdb, gp]
-        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+        os: [24.04]
+        db: [pg]
+        runner: [ubuntu-24.04]
       fail-fast: false
     runs-on: ${{ matrix.runner }}
     name: wal-g-${{ matrix.db }}-${{ matrix.os }}-${{ contains(matrix.runner, 'arm') &&'aarch64' || 'amd64' }}
@@ -53,7 +56,7 @@ jobs:
       - name: Install build dependencies
         run: |
           apt-get update
-          apt-get install -y liblzo2-dev brotli libsodium-dev curl git cmake build-essential tzdata
+          apt-get install -y liblzo2-dev libsodium-dev curl git cmake build-essential tzdata
 
       - name: Checkout code
         uses: actions/checkout@v7
@@ -70,6 +73,12 @@ jobs:
  
       - name: Make deps
         run: make deps
+
+      - name: Throw-away brotli
+        run: git -C submodules/brotli reset --hard
+
+      - name: Re-tag locally for clean go mod meta
+        run: git tag -f ${{ github.ref_name }}
 
       - name: Build WAL-G
         run: make ${{ matrix.db }}_build
